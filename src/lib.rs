@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Talend configuration
 #[derive(Debug, Clone)]
 pub struct TalendConfig {
@@ -17,8 +23,8 @@ pub struct TalendConfig {
 impl Default for TalendConfig {
     fn default() -> Self {
         Self {
-            workspace_path: PathBuf::from("~/TalendStudio-workspace"),
-            job_path: PathBuf::from("~/TalendStudio-workspace/Jobs"),
+            workspace_path: home_dir().join("TalendStudio-workspace"),
+            job_path: home_dir().join("TalendStudio-workspace/Jobs"),
         }
     }
 }
@@ -51,7 +57,7 @@ mod tests {
         let config = TalendConfig::new();
         assert_eq!(
             config.workspace_path,
-            PathBuf::from("~/TalendStudio-workspace")
+            home_dir().join("TalendStudio-workspace")
         );
     }
 }
