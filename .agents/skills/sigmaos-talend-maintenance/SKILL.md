@@ -1,6 +1,6 @@
 ---
 name: sigmaos-talend-maintenance
-description: Maintain SigmaOS-talend (component): SigmaOS integration component
+description: "Maintain SigmaOS-talend (component): SigmaOS integration component"
 ---
 
 # SigmaOS-talend Maintenance & Parity Skill
