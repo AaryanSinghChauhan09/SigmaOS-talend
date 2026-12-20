@@ -1,6 +1,6 @@
 # SigmaOS-talend
 
-SigmaOS integration component
+SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library.
 
 ## Overview
 
