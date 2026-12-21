@@ -3,3 +3,6 @@ name = "SigmaOS-talend"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library"
+
+[maturity]
+status = "implemented"
