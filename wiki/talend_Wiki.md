@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-talend is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-talend`
 
 **Depends on:** (none)
 
