@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library
+- **Description:** Front-end over the `SigmaOS_talend` integration library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-talend` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,10 +1,10 @@
 # SigmaOS-talend
 
-SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library.
+Front-end over the `SigmaOS_talend` integration library.
 
 ## Overview
 
-`SigmaOS-talend` — SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library. It follows the fleet-wide
+`SigmaOS-talend` — Front-end over the `SigmaOS_talend` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

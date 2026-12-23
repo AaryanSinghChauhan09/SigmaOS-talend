@@ -1,6 +1,6 @@
 # SigmaOS-talend
 
-> SigmaOS-talend CLI — front-end over the `SigmaOS_talend` integration library
+> Front-end over the `SigmaOS_talend` integration library
 
 Data-integration component for SigmaOS: job management, launch/status
 helpers, and pipeline metadata for Talend-class ETL workloads.
