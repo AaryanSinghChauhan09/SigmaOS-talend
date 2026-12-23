@@ -30,5 +30,5 @@ sigmaos-talend --help
 
 ## See Also
 
-- [SigmaOS-data](https://github.com/AaryanSinghChauhan09/SigmaOS-data)
+- [SigmaOS-dbeaver](https://github.com/AaryanSinghChauhan09/SigmaOS-dbeaver)
 - [SigmaOS-airflow](https://github.com/AaryanSinghChauhan09/SigmaOS-airflow)
